@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e0f11" />
+    <meta name="application-name" content="ToneGuide" />
+    <meta name="apple-mobile-web-app-title" content="ToneGuide" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Turn a photo into a numbered shade map. Pick colours, sample paint values and export a guide or stencil as PNG or SVG. Images stay on your device."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ToneGuide" />
+    <meta property="og:title" content="ToneGuide — See exactly where every shade goes." />
+    <meta
+      property="og:description"
+      content="Map a reference photo into numbered shades, trace contours and isolate individual tones. Works offline on your device."
+    />
+    <meta property="og:url" content="./" />
+    <meta property="og:image" content="./toneguide-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ToneGuide compares a marble portrait with a blue map of its shadows and highlights."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ToneGuide — See exactly where every shade goes." />
+    <meta
+      name="twitter:description"
+      content="Create a numbered shade map for tattooing, painting or illustration, directly in your browser."
+    />
+    <meta name="twitter:image" content="./toneguide-preview.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="ToneGuide compares a marble portrait with a blue map of its shadows and highlights."
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" as="image" href="./previews/original.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="./previews/guide.webp" fetchpriority="high" />
+    <link rel="icon" href="./icons/mark.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>ToneGuide — See exactly where every shade goes.</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
