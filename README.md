@@ -4,7 +4,7 @@
 
 ToneGuide turns a reference photo into named tonal bands for black-and-grey tattoo work, painting and illustration. Run it in a browser without an account. The app is static and works offline after its first complete production load.
 
-**Live demo** — Replace `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/` with your Pages URL after deployment.
+[Live demo](https://wantandwonder.github.io/ToneGuide/)
 
 ![ToneGuide with a marble reference, split preview and three sample buttons](docs/start-desktop.jpg)
 
