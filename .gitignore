@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env*
+tmp/
+test-results/
+playwright-report/
+coverage/
+# Private reference materials in the original working folder
+/breakdown.md
+/transcript.md
+/screenshots/
+
+/release/
